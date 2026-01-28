@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Global styles can go here.
+  Since we are using Tailwind, we mostly use utility classes.
+*/
+body {
+  background-color: #f3f4f6; /* light gray background */
+}
